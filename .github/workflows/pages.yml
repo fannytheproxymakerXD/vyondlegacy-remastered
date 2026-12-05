@@ -1,4 +1,4 @@
-name: Deploy documentation to GitHub Pages
+name: Deploy app frontend to GitHub Pages
 
 on:
   push:
@@ -26,6 +26,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: html
       - id: deployment
         uses: actions/deploy-pages@v4
